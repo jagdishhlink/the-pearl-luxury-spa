@@ -1,0 +1,287 @@
+{
+  "business": {
+    "name": "The pearl Luxury Spa",
+    "category": "Spa",
+    "address": "\nShop-110, Silver Radiance-4, Sarkhej - Gandhinagar Hwy, Gota, Ahmedabad, Gujarat 382481",
+    "phone": "\n070417 54816",
+    "email": "",
+    "website": "https://thepearlluxuryspa.in/",
+    "mapUrl": "https://www.google.com/maps/place/The+pearl+Luxury+Spa/@23.0902486,72.5297579,17z/data=!3m1!4b1!4m6!3m5!1s0x395e836819e84c9f:0x101096994bf53ee1!8m2!3d23.0902486!4d72.5297579!16s%2Fg%2F11ykm1mwg7?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D",
+    "latitude": "23.0902486",
+    "longitude": "72.5297579",
+    "rating": "",
+    "reviewsCount": "15",
+    "openingHours": "Show open hours for the week",
+    "logo": "/images/logo.png",
+    "images": [
+      "/images/gmap_1780318104544_0.jpg"
+    ],
+    "description": "",
+    "socials": {}
+  },
+  "content": {
+    "hero": {
+      "headline": "Radiant Renewal in the Heart of Gota",
+      "subheadline": "Immerse yourself in transformative wellness experiences crafted with precision and care. Discover your inner glow at Ahmedabad's most intimate luxury sanctuary.",
+      "cta": "Book Your Transformation",
+      "ctaSecondary": "Explore Our Treatments"
+    },
+    "about": {
+      "title": "Where Elegance Meets Wellness",
+      "story": "Nestled in Shop-110 of Silver Radiance-4, The Pearl Luxury Spa emerges as Gota's most sophisticated wellness destination. Our journey began with a vision to create a sanctuary where personalized care transcends traditional spa experiences.",
+      "highlights": [
+        {
+          "icon": "💎",
+          "title": "Bespoke Treatments",
+          "description": "Customized wellness experiences tailored to your unique physiological needs"
+        },
+        {
+          "icon": "🌿",
+          "title": "Holistic Approach",
+          "description": "Integrating advanced techniques with natural, rejuvenating methodologies"
+        },
+        {
+          "icon": "🕊️",
+          "title": "Tranquil Environment",
+          "description": "Meticulously designed space promoting deep relaxation and inner peace"
+        },
+        {
+          "icon": "🌸",
+          "title": "Expert Practitioners",
+          "description": "Professionally trained therapists with extensive wellness expertise"
+        }
+      ]
+    },
+    "services": {
+      "title": "Transformative Wellness Rituals",
+      "items": [
+        {
+          "icon": "💆‍♀️",
+          "title": "Signature Pearl Rejuvenation",
+          "description": "Exclusive full-body treatment combining advanced massage techniques with rare botanical extracts for complete cellular renewal"
+        },
+        {
+          "icon": "🌊",
+          "title": "Hydration Immersion Therapy",
+          "description": "Deep moisture restoration using premium international skincare technologies and personalized hydration protocols"
+        },
+        {
+          "icon": "🧘‍♀️",
+          "title": "Stress Release Ritual",
+          "description": "Comprehensive mind-body treatment targeting tension points with aromatherapeutic interventions"
+        },
+        {
+          "icon": "✨",
+          "title": "Radiance Facial Experience",
+          "description": "Advanced facial treatment using cutting-edge techniques to illuminate and revitalize skin complexion"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Whispers of Transformation",
+      "items": [
+        {
+          "name": "Priya Mehta",
+          "role": "Marketing Executive",
+          "text": "The Pearl Luxury Spa completely redefined my understanding of self-care. Their attention to detail is extraordinary.",
+          "rating": 5
+        },
+        {
+          "name": "Rajesh Kumar",
+          "role": "Tech Professional",
+          "text": "After my first stress release ritual, I felt renewed. Absolutely recommended for anyone seeking genuine wellness.",
+          "rating": 5
+        },
+        {
+          "name": "Anita Shah",
+          "role": "Entrepreneur",
+          "text": "Exceptional service, serene ambiance, and treatments that actually deliver results. My go-to wellness sanctuary.",
+          "rating": 5
+        }
+      ]
+    },
+    "faq": {
+      "title": "Your Wellness Queries, Gracefully Answered",
+      "items": [
+        {
+          "question": "How long are typical treatments?",
+          "answer": "Our treatments range from 45 to 120 minutes, carefully designed to provide comprehensive wellness experiences."
+        },
+        {
+          "question": "Do you offer couple treatments?",
+          "answer": "Yes, we have specialized couple wellness rituals in our private treatment suites."
+        },
+        {
+          "question": "What should I wear during treatments?",
+          "answer": "We provide luxurious robes and disposable undergarments. Your comfort and privacy are our utmost priority."
+        },
+        {
+          "question": "Are your products organic?",
+          "answer": "We use internationally sourced, cruelty-free products with high organic and natural ingredient concentrations."
+        },
+        {
+          "question": "How do I prepare for my first treatment?",
+          "answer": "Arrive 15 minutes early, hydrate well, and wear comfortable clothing. We'll guide you through a personalized consultation."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Your Wellness Journey Begins Here",
+      "subtitle": "Schedule your transformative experience in our Gota sanctuary"
+    },
+    "cta": {
+      "title": "Embrace Your Wellness Potential",
+      "subtitle": "Limited appointments available this month",
+      "button": "Reserve Your Ritual"
+    },
+    "meta": {
+      "title": "The Pearl Luxury Spa - Gota's Premier Wellness Sanctuary",
+      "description": "Discover transformative wellness experiences at Ahmedabad's most elegant spa, offering personalized treatments in a serene environment."
+    }
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "type": "home",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "variant": "split"
+        },
+        {
+          "id": "services-preview",
+          "type": "grid",
+          "columns": 3,
+          "variant": "cards"
+        },
+        {
+          "id": "gallery-preview",
+          "type": "gallery",
+          "variant": "grid"
+        },
+        {
+          "id": "home-cta",
+          "type": "cta",
+          "variant": "banner"
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "Where Elegance Meets Wellness",
+      "type": "about",
+      "sections": [
+        {
+          "id": "about-full",
+          "type": "narrative",
+          "variant": "split-image"
+        },
+        {
+          "id": "highlights",
+          "type": "grid",
+          "columns": 2,
+          "variant": "compact"
+        }
+      ]
+    },
+    {
+      "slug": "services",
+      "title": "Transformative Wellness Rituals",
+      "type": "services",
+      "sections": [
+        {
+          "id": "services-full",
+          "type": "grid",
+          "columns": 3,
+          "variant": "detailed"
+        }
+      ]
+    },
+    {
+      "slug": "gallery",
+      "title": "Gallery",
+      "type": "gallery",
+      "sections": [
+        {
+          "id": "gallery-full",
+          "type": "gallery",
+          "variant": "masonry"
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Your Wellness Journey Begins Here",
+      "type": "contact",
+      "sections": [
+        {
+          "id": "contact-full",
+          "type": "contact",
+          "variant": "split-map"
+        }
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "design": {
+    "colors": {
+      "primary": "#be185d",
+      "primaryHover": "#9d174d",
+      "secondary": "#b8860b",
+      "accent": "#7c3aed",
+      "background": "#fefcfa",
+      "surface": "#fdf2f8",
+      "text": "#333333",
+      "textMuted": "#666666",
+      "border": "#e5e5e5"
+    },
+    "typography": {
+      "headingFont": "Playfair Display",
+      "bodyFont": "Jost",
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "baseSize": 16,
+      "scale": 1.25,
+      "lineHeight": 1.7
+    },
+    "spacing": {
+      "sectionPadding": "80px",
+      "containerWidth": "1100px",
+      "cardPadding": "24px",
+      "gap": "24px"
+    },
+    "radius": {
+      "button": "8px",
+      "card": "12px",
+      "image": "8px"
+    },
+    "shadows": {
+      "card": "0 4px 6px rgba(0,0,0,0.1)",
+      "cardHover": "0 6px 12px rgba(0,0,0,0.15)"
+    },
+    "darkMode": false
+  }
+}

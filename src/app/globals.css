@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #be185d;
+  --color-secondary: #b8860b;
+  --color-accent: #7c3aed;
+  --color-bg: #fefcfa;
+  --color-text: #333333;
+  --color-muted: #666666;
+  --color-surface: #fdf2f8;
+  --color-border: #e5e5e5;
+  --font-heading: "Playfair Display", sans-serif;
+  --font-body: "Jost", sans-serif;
+  --radius-button: 8px;
+  --radius-card: 12px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
